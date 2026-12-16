@@ -24,3 +24,13 @@ Kruskal dan Prim menghasilkan MST yang sama. Biayanya turun 72.9%, tapi 30 dari 
 | Dijkstra | O((V + E) log V) | O(V + E) |
 
 Detail tahapan penelitian dan pemetaannya ke bagian artikel ada di `docs/METODOLOGI.md`.
+
+## Dokumen Final
+
+| Dokumen | Lokasi |
+|---|---|
+| Artikel (Word) | `article/Cost-Minimal_Inter-Data-Center_Connectivity_for_AI_Infrastructure__A_Comparative_Analysis_of_Kruskal_Prim_and_Dijkstra_Algorithms.docx` |
+| Artikel (PDF) | `article/Cost-Minimal_Inter-Data-Center_Connectivity_for_AI_Infrastructure__A_Comparative_Analysis_of_Kruskal_Prim_and_Dijkstra_Algorithms.pdf` |
+| Slide presentasi (PDF) | `slides/Konektivitas_Antar-Data_Center_Untuk_Infrastruktur_AI.pdf` |
+| Link jurnal tujuan | `LINK_JURNAL.txt` ([ITSmart](https://jurnal.uns.ac.id/itsmart)) |
+| Link presentasi (Youtube) | https://youtu.be/GUxy_Enwtmk |
