@@ -1,6 +1,6 @@
 # Data Center Connectivity: Perbandingan Algoritma Kruskal, Prim, dan Dijkstra
 
-halo guys kalian kenapa kok menghilang 1 per 1? Pemodelan 10 data center sebagai graf berbobot tak berarah dengan 22 kandidat koneksi. Setiap sisi punya dua bobot: biaya pembangunan dan latensi. Kruskal dan Prim dipakai untuk mencari jaringan termurah (MST berdasarkan biaya), lalu Dijkstra dipakai untuk melihat seberapa besar latensi antar data center berubah setelah jaringan dipangkas menjadi MST.
+Pemodelan 10 data center sebagai graf berbobot tak berarah dengan 22 kandidat koneksi. Setiap sisi punya dua bobot: biaya pembangunan dan latensi. Kruskal dan Prim dipakai untuk mencari jaringan termurah (MST berdasarkan biaya), lalu Dijkstra dipakai untuk melihat seberapa besar latensi antar data center berubah setelah jaringan dipangkas menjadi MST.
 
 ## Hasil (Output)
 
