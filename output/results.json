@@ -1,0 +1,149 @@
+{
+  "worst_pair": [
+    "DC-B",
+    "DC-H"
+  ],
+  "n": 10,
+  "m": 22,
+  "kruskal": {
+    "cost": 66.56,
+    "edges": [
+      [
+        "DC-E",
+        "DC-F"
+      ],
+      [
+        "DC-A",
+        "DC-B"
+      ],
+      [
+        "DC-G",
+        "DC-H"
+      ],
+      [
+        "DC-D",
+        "DC-E"
+      ],
+      [
+        "DC-A",
+        "DC-D"
+      ],
+      [
+        "DC-E",
+        "DC-G"
+      ],
+      [
+        "DC-I",
+        "DC-J"
+      ],
+      [
+        "DC-A",
+        "DC-C"
+      ],
+      [
+        "DC-D",
+        "DC-J"
+      ]
+    ]
+  },
+  "prim": {
+    "cost": 66.56,
+    "edges": [
+      [
+        "DC-A",
+        "DC-B"
+      ],
+      [
+        "DC-A",
+        "DC-D"
+      ],
+      [
+        "DC-D",
+        "DC-E"
+      ],
+      [
+        "DC-E",
+        "DC-F"
+      ],
+      [
+        "DC-E",
+        "DC-G"
+      ],
+      [
+        "DC-G",
+        "DC-H"
+      ],
+      [
+        "DC-A",
+        "DC-C"
+      ],
+      [
+        "DC-D",
+        "DC-J"
+      ],
+      [
+        "DC-J",
+        "DC-I"
+      ]
+    ]
+  },
+  "same_edge_set": true,
+  "total_cost_all_edges": 245.38,
+  "latency": {
+    "original": {
+      "mean": 87.35422222222222,
+      "max": 159.4
+    },
+    "mst_cost": {
+      "mean": 123.76933333333334,
+      "max": 257.91
+    },
+    "mst_latency": {
+      "mean": 124.16666666666667,
+      "max": 262.49,
+      "cost": 68.31,
+      "edges": [
+        [
+          "DC-E",
+          "DC-F"
+        ],
+        [
+          "DC-G",
+          "DC-H"
+        ],
+        [
+          "DC-A",
+          "DC-D"
+        ],
+        [
+          "DC-A",
+          "DC-B"
+        ],
+        [
+          "DC-E",
+          "DC-G"
+        ],
+        [
+          "DC-A",
+          "DC-C"
+        ],
+        [
+          "DC-D",
+          "DC-F"
+        ],
+        [
+          "DC-D",
+          "DC-J"
+        ],
+        [
+          "DC-I",
+          "DC-J"
+        ]
+      ]
+    },
+    "pairs_worse": 30,
+    "pairs": 45,
+    "ratio_mean": 1.4306995653143713,
+    "ratio_max": 3.6928286160791806
+  }
+}

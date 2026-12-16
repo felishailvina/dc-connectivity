@@ -1,0 +1,53 @@
+Dataset: data/dataset.csv  |V|=10  |E|=22  komponen=1
+Catatan: biaya dan latensi adalah data simulasi.
+
+=== KRUSKAL (bobot = biaya) ===
+  TERIMA DC-E-DC-F biaya=1.89
+  TERIMA DC-A-DC-B biaya=6.05
+  TERIMA DC-G-DC-H biaya=6.64
+  TERIMA DC-D-DC-E biaya=7.15
+  TERIMA DC-A-DC-D biaya=7.63
+  TERIMA DC-E-DC-G biaya=7.78
+  TERIMA DC-I-DC-J biaya=8.30
+  TERIMA DC-A-DC-C biaya=8.38
+  TOLAK  DC-B-DC-C biaya=8.56 (membentuk siklus)
+  TOLAK  DC-B-DC-D biaya=8.70 (membentuk siklus)
+  TOLAK  DC-D-DC-F biaya=8.90 (membentuk siklus)
+  TOLAK  DC-F-DC-G biaya=11.22 (membentuk siklus)
+  TOLAK  DC-A-DC-E biaya=11.57 (membentuk siklus)
+  TOLAK  DC-B-DC-H biaya=12.60 (membentuk siklus)
+  TERIMA DC-D-DC-J biaya=12.74
+  Sisi MST      : DC-E-DC-F, DC-A-DC-B, DC-G-DC-H, DC-D-DC-E, DC-A-DC-D, DC-E-DC-G, DC-I-DC-J, DC-A-DC-C, DC-D-DC-J
+  Total biaya   : 66.56 (spanning tree lengkap: True)
+
+=== PRIM (bobot = biaya, mulai DC-A) ===
+  TAMBAH DC-A-DC-B biaya=6.05
+  TAMBAH DC-A-DC-D biaya=7.63
+  TAMBAH DC-D-DC-E biaya=7.15
+  TAMBAH DC-E-DC-F biaya=1.89
+  TAMBAH DC-E-DC-G biaya=7.78
+  TAMBAH DC-G-DC-H biaya=6.64
+  TAMBAH DC-A-DC-C biaya=8.38
+  TAMBAH DC-D-DC-J biaya=12.74
+  TAMBAH DC-J-DC-I biaya=8.30
+  Sisi MST      : DC-E-DC-F, DC-A-DC-B, DC-G-DC-H, DC-D-DC-E, DC-A-DC-D, DC-E-DC-G, DC-J-DC-I, DC-A-DC-C, DC-D-DC-J
+  Total biaya   : 66.56 (spanning tree lengkap: True)
+
+=== PERBANDINGAN KRUSKAL vs PRIM ===
+  Total biaya sama      : True
+  Himpunan sisi identik : True
+  Total biaya seluruh kandidat sisi: 245.38; penghematan MST: 72.9%
+
+=== DIJKSTRA (bobot = latensi) ===
+  Jumlah pasangan DC dievaluasi: 45
+  Jaringan                     Sisi    Biaya  Rata2 (ms)  Maks (ms)
+  Awal (semua kandidat sisi)     22   245.38       87.35     159.40
+  MST biaya (Kruskal/Prim)        9    66.56      123.77     257.91
+  MST latensi (baseline)          9    68.31      124.17     262.49
+  Pasangan DC yang latensinya memburuk di MST biaya: 30/45
+  Rasio latensi MST/awal  rata2=1.431  maks=3.693  min=1.000
+
+  Pasangan dengan degradasi latensi terbesar: DC-B <-> DC-H
+  Jalur DC-B->DC-H [Awal]: DC-B -> DC-H  latensi=57.59 ms
+  Jalur DC-B->DC-H [MST biaya]: DC-B -> DC-A -> DC-D -> DC-E -> DC-G -> DC-H  latensi=212.67 ms
+

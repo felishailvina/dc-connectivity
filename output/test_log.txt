@@ -1,0 +1,6 @@
+OK  DSU
+OK  validasi: self-loop, biaya/latensi negatif, sisi ganda ditolak
+OK  graf tidak terhubung: forest 2 sisi, latensi tak terjangkau = inf
+OK  kasus bobot sama: total sama (3.0); Kruskal=[['A', 'B'], ['B', 'C'], ['C', 'D']] Prim(mulai C)=[['A', 'B'], ['A', 'D'], ['B', 'C']]; identik=False
+OK  200 graf acak: Kruskal, Prim, Dijkstra sesuai NetworkX
+SEMUA PENGUJIAN LULUS
