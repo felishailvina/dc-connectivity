@@ -1,0 +1,37 @@
+Pasangan: 45; rasio=1 (tidak berubah): 15
+Median latensi awal=84.13 ms; median latensi MST=127.08 ms
+Median rasio=1.196; pasangan rasio>=2: 7
+Total latensi semua pasangan: awal=3930.94 ms, MST=5569.62 ms
+5 pasangan degradasi terbesar:
+  DC-B-DC-H: 57.59 -> 212.67 ms (x3.693)
+  DC-G-DC-I: 67.62 -> 228.91 ms (x3.385)
+  DC-H-DC-I: 94.94 -> 257.91 ms (x2.717)
+  DC-F-DC-I: 76.46 -> 190.46 ms (x2.491)
+  DC-B-DC-G: 78.94 -> 183.67 ms (x2.327)
+Diameter MST (hop) = 5; derajat simpul MST = {'DC-A': 3, 'DC-B': 1, 'DC-C': 1, 'DC-D': 3, 'DC-E': 3, 'DC-H': 1, 'DC-J': 2, 'DC-F': 1, 'DC-G': 2, 'DC-I': 1}
+Jumlah daun MST = 5
+Augmentasi MST + 1 sisi (basis: biaya 66.56, rata2 123.77 ms). Urut rata2 latensi:
+  +DC-G-DC-I biaya+13.19 total=79.75 rata2=112.00 ms maks=214.96 ms penurunan/biaya=0.892 ms per satuan
+  +DC-F-DC-I biaya+19.57 total=86.13 rata2=114.66 ms maks=214.96 ms penurunan/biaya=0.466 ms per satuan
+  +DC-B-DC-H biaya+12.60 total=79.16 rata2=114.75 ms maks=257.91 ms penurunan/biaya=0.716 ms per satuan
+  +DC-E-DC-J biaya+14.67 total=81.23 rata2=116.22 ms maks=215.47 ms penurunan/biaya=0.514 ms per satuan
+  +DC-H-DC-I biaya+17.52 total=84.08 rata2=116.44 ms maks=214.96 ms penurunan/biaya=0.418 ms per satuan
+  +DC-B-DC-G biaya+14.50 total=81.06 rata2=117.26 ms maks=257.91 ms penurunan/biaya=0.449 ms per satuan
+  +DC-B-DC-D biaya+8.70 total=75.26 rata2=118.57 ms maks=257.91 ms penurunan/biaya=0.598 ms per satuan
+  +DC-C-DC-H biaya+19.70 total=86.26 rata2=119.33 ms maks=257.91 ms penurunan/biaya=0.226 ms per satuan
+  +DC-C-DC-J biaya+18.12 total=84.68 rata2=120.95 ms maks=257.91 ms penurunan/biaya=0.156 ms per satuan
+  +DC-D-DC-F biaya+8.90 total=75.46 rata2=122.33 ms maks=257.91 ms penurunan/biaya=0.161 ms per satuan
+  +DC-B-DC-C biaya+8.56 total=75.12 rata2=123.07 ms maks=257.91 ms penurunan/biaya=0.081 ms per satuan
+  +DC-A-DC-E biaya+11.57 total=78.13 rata2=123.52 ms maks=257.91 ms penurunan/biaya=0.022 ms per satuan
+  +DC-F-DC-G biaya+11.22 total=77.78 rata2=123.71 ms maks=257.91 ms penurunan/biaya=0.005 ms per satuan
+Benchmark: waktu / (m log2 n) dalam nanodetik
+  sparse n=100   m=400    K=  58.3  P=  66.6  D=  35.4
+  sparse n=200   m=800    K=  61.3  P=  64.6  D=  33.5
+  sparse n=400   m=1600   K=  82.8  P=  68.5  D=  39.3
+  sparse n=800   m=3200   K=  73.9  P=  68.4  D=  39.0
+  sparse n=1600  m=6400   K=  70.5  P=  96.7  D=  45.4
+  sparse n=3200  m=12800  K=  80.5  P=  97.1  D=  43.7
+  dense  n=100   m=1237   K=  49.2  P=  69.2  D=  25.1
+  dense  n=200   m=4975   K=  46.3  P=  80.0  D=  19.4
+  dense  n=400   m=19950  K=  52.3  P= 106.3  D=  23.9
+  dense  n=800   m=79900  K=  55.4  P= 177.1  D=  32.2
